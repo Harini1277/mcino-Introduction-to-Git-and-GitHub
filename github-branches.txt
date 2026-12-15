@@ -1,0 +1,8 @@
+git branch -avv
+* bug-fix-revert                ed8b90e [origin/bug-fix-revert] Revert "Fix typo in README copyright"
+  bug-fix-typo                  b48959a [origin/bug-fix-typo: ahead 1] Fix typo in README copyright
+  main                          7ae8228 [origin/main] Fix typo in README copyright
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert ed8b90e Revert "Fix typo in README copyright"
+  remotes/origin/bug-fix-typo   89c144e Add files via upload
+  remotes/origin/main           7ae8228 Fix typo in README copyright
